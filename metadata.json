@@ -1,0 +1,6 @@
+{
+  "name": "Smart Recruiter Agent",
+  "description": "An AI-assisted technical interview practice prototype with real-time heuristic scoring, multi-role interview sessions, and performance analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
